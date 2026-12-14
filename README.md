@@ -17,7 +17,11 @@ npm run dev
 npm run build
 ```
 
-This writes a static site to `dist/`. You can host it on GitHub Pages, Netlify, Vercel or any static host.
+This writes a static site to `dist/`. You can host it on any static host.
+
+## Live site
+
+Every push to `main` is deployed to GitHub Pages by `.github/workflows/deploy.yml`, at https://horizon267.github.io/frostline/. Pages must be set to deploy from **GitHub Actions** (Settings → Pages → Source).
 
 ## Where things live
 
