@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frostline — experiments in cold light</title>
+  <meta name="description" content="A scroll-driven WebGL demo." />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div id="loader"><span>FROSTLINE</span><i></i></div>
+
+  <header class="hud">
+    <a class="logo" href="#top">FROSTLINE<sup>®</sup></a>
+    <nav><a href="#s1">Surface</a><a href="#s2">Fracture</a><a href="#s3">Core</a><a href="#s4">Horizon</a></nav>
+  </header>
+
+  <aside class="progress"><span class="count">00</span><div class="bar"><i></i></div><span>04</span></aside>
+
+  <main>
+    <section id="top" class="panel hero">
+      <h1 class="reveal">Frost<br />line</h1>
+      <p class="reveal">Experiments in cold light.</p>
+      <div class="cue">Scroll <span></span></div>
+    </section>
+    <section id="s1" class="panel right">
+      <small class="reveal">01 / Surface</small>
+      <h2 class="reveal">Every structure begins as a pattern frozen in place.</h2>
+    </section>
+    <section id="s2" class="panel left">
+      <small class="reveal">02 / Fracture</small>
+      <h2 class="reveal">Pressure finds the faults. Light finds the way through.</h2>
+    </section>
+    <section id="s3" class="panel right">
+      <small class="reveal">03 / Core</small>
+      <h2 class="reveal">At the center, something is still warm.</h2>
+    </section>
+    <section id="s4" class="panel center">
+      <small class="reveal">04 / Horizon</small>
+      <h2 class="reveal">Rise above it all.</h2>
+      <a class="btn reveal" href="#top">Back to the surface ↑</a>
+      <footer>Built with three.js · A demo</footer>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
